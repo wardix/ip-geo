@@ -1,4 +1,4 @@
-import { SQL } from 'bun';
-import { config } from './config';
+import { SQL } from 'bun'
+import { config } from './config'
 
-export const sql = new SQL(config.databaseUrl);
+export const sql = new SQL(config.databaseUrl)
